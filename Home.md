@@ -1,1 +1,1 @@
-Bem vindo a wiki do self-service, aqui será possível encontrar algumas documentações específicas sobre o projeto e que não foram abordadas no arquivo [README](https://github.com/cloud-burger/self-service/blob/main/README.md).
+Bem vindo a wiki do self-service, aqui será possível encontrar algumas documentações específicas sobre o projeto e que não foram abordadas no arquivo [README.md](https://github.com/cloud-burger/self-service/blob/main/README.md).
