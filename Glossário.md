@@ -1,4 +1,4 @@
-Neste glossário se encontra o dicionário da Linguagem Ubíqua. Com está linguagem será possível comparar os termos utilizados no [event storming](https://miro.com/app/board/uXjVK5Nr1BA=/?share_link_id=11817283144) com os termos do código do projeto. No código, todos os termos foram transcritos para o inglês. 
+Neste glossário se encontra o dicionário da Linguagem Ubíqua. Com esta linguagem será possível comparar os termos utilizados no [event storming](https://miro.com/app/board/uXjVK5Nr1BA=/?share_link_id=11817283144) com os termos do código do projeto. No código, todos os termos foram transcritos para o inglês. 
 
 # Termos 
 * **Customer (Cliente)**: Cliente que está realizando o pedido.
